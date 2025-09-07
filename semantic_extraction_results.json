@@ -1,0 +1,209 @@
+{
+  "document_title": "REST API仕様書 v2.1",
+  "document_purpose": "本APIは顧客データの管理と分析機能を提供し、リアルタイムでのデータアクセスを可能にする",
+  "document_summary": "Document: REST API仕様書 v2.1. Purpose: 本APIは顧客データの管理と分析機能を提供し、リアルタイムでのデータアクセスを可能にする. Key functions: 目的: 本APIは顧客データの管理と分析機能を提供し、リアルタイムでのデータアクセスを可能にする。, 目的: 本APIは顧客データの管理と分析機能を提供し、リアルタイムでのデータアクセスを可能にする, 顧客データ削除機能 - DELETE /api/customers/{id}. Contains 21 configuration parameters. Document type: specification.",
+  "functional_overview": [
+    "目的: 本APIは顧客データの管理と分析機能を提供し、リアルタイムでのデータアクセスを可能にする。",
+    "目的: 本APIは顧客データの管理と分析機能を提供し、リアルタイムでのデータアクセスを可能にする",
+    "顧客データ削除機能 - DELETE /api/customers/{id}",
+    "バッチ処理機能 - 複数データの一括操作",
+    "• 顧客データ削除機能 - DELETE /api/customers/{id}",
+    "• バッチ処理機能 - 複数データの一括操作",
+    "目的: 本APIは顧客データの管理と分析機能を提供し、リアルタイムでのデータアクセスを",
+    "概要: このREST APIシステムは、JSON形式でのデータ交換をサポートし、認証機能とレート制限機能を備えています。",
+    "概要: このREST APIシステムは、JSON形式でのデータ交換をサポートし、認証機能とレート制限機能を備えています",
+    "顧客データ作成機能 - POST /api/customers",
+    "顧客データ更新機能 - PUT /api/customers/{id}",
+    "認証・認可機能 - OAuth 2.0対応",
+    "• 顧客データ作成機能 - POST /api/customers",
+    "• 顧客データ更新機能 - PUT /api/customers/{id}",
+    "• 認証・認可機能 - OAuth 2.0対応"
+  ],
+  "parameters": [
+    {
+      "name": "目的",
+      "type": "string",
+      "description": "本APIは顧客データの管理と分析機能を提供し、リアルタイムでのデータアクセスを可能にする。",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "概要",
+      "type": "string",
+      "description": "このREST APIシステムは、JSON形式でのデータ交換をサポートし、認証機能とレート制限機能を備えています。",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "主な機能",
+      "type": "string",
+      "description": "• 顧客データ取得機能 - GET /api/customers",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "顧客データ取得機能",
+      "type": "string",
+      "description": "- GET /api/customers",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "顧客データ作成機能",
+      "type": "string",
+      "description": "- POST /api/customers",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "顧客データ更新機能",
+      "type": "string",
+      "description": "- PUT /api/customers/{id}",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "顧客データ削除機能",
+      "type": "string",
+      "description": "- DELETE /api/customers/{id}",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "認証",
+      "type": "string",
+      "description": "・認可機能 - OAuth 2.0対応",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "レート制限機能",
+      "type": "string",
+      "description": "- 1分間に100リクエスト",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "データ検索機能",
+      "type": "string",
+      "description": "- クエリパラメータによる絞り込み",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "バッチ処理機能",
+      "type": "string",
+      "description": "- 複数データの一括操作",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "設定パラメータ",
+      "type": "string",
+      "description": "api_version: APIバージョン (string) デフォルト: v2.1",
+      "default_value": "v2.1",
+      "constraints": null
+    },
+    {
+      "name": "base_url",
+      "type": "string",
+      "description": "ベースURL (string) デフォルト: https://api.example.com",
+      "default_value": "https://api.example.com",
+      "constraints": null
+    },
+    {
+      "name": "timeout",
+      "type": "number",
+      "description": "タイムアウト時間 (number) デフォルト: 30",
+      "default_value": "30",
+      "constraints": null
+    },
+    {
+      "name": "max_retries",
+      "type": "number",
+      "description": "最大リトライ回数 (number) デフォルト: 3",
+      "default_value": "3",
+      "constraints": null
+    },
+    {
+      "name": "rate_limit",
+      "type": "number",
+      "description": "レート制限 (number) デフォルト: 100",
+      "default_value": "100",
+      "constraints": null
+    },
+    {
+      "name": "auth_method",
+      "type": "string",
+      "description": "認証方式 (string) デフォルト: oauth2",
+      "default_value": "oauth2",
+      "constraints": null
+    },
+    {
+      "name": "response_format",
+      "type": "string",
+      "description": "レスポンス形式 (string) デフォルト: json",
+      "default_value": "json",
+      "constraints": null
+    },
+    {
+      "name": "enable_logging",
+      "type": "boolean",
+      "description": "ログ出力有効 (boolean) デフォルト: true",
+      "default_value": "true",
+      "constraints": null
+    },
+    {
+      "name": "技術仕様",
+      "type": "string",
+      "description": "HTTP/1.1およびHTTP/2プロトコルをサポート。SSL/TLS暗号化必須。",
+      "default_value": null,
+      "constraints": null
+    },
+    {
+      "name": "図1",
+      "type": "string",
+      "description": "API アーキテクチャ図",
+      "default_value": null,
+      "constraints": null
+    }
+  ],
+  "metadata": {
+    "element_correlations": [],
+    "confidence_scores": {
+      "document_title": 1.0,
+      "document_purpose": 0.8999999999999999,
+      "functional_overview": 0.9,
+      "parameters": 0.8999999999999999,
+      "document_summary": 1.0
+    },
+    "processing_metadata": {
+      "nlp_enabled": true,
+      "visual_correlation_enabled": true,
+      "confidence_threshold": 0.6,
+      "extraction_methods_used": [
+        "title_extraction",
+        "purpose_extraction",
+        "functional_overview_extraction",
+        "parameter_extraction",
+        "summary_generation",
+        "visual_correlation",
+        "advanced_nlp"
+      ],
+      "document_complexity": {
+        "total_elements": 7,
+        "element_distribution": {
+          "titles": 4,
+          "headings": 0,
+          "body": 0,
+          "captions": 1,
+          "labels": 0
+        },
+        "document_type": "specification",
+        "complexity_score": 0.8,
+        "readability_score": 0.68,
+        "keyword_density": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "target_fields": [
+    {
+      "name": "meeting_title",
+      "type": "string",
+      "required": true,
+      "description": "Title or subject of the meeting",
+      "extraction_hints": ["meeting", "conference", "discussion", "会議", "打ち合わせ"]
+    },
+    {
+      "name": "meeting_date",
+      "type": "string",
+      "required": true,
+      "description": "Date and time of the meeting",
+      "extraction_hints": ["date", "time", "when", "日時", "日付"]
+    },
+    {
+      "name": "attendees",
+      "type": "array",
+      "required": false,
+      "description": "List of meeting attendees",
+      "extraction_hints": ["attendee", "participant", "member", "参加者", "出席者"]
+    },
+    {
+      "name": "agenda_items",
+      "type": "array",
+      "required": false,
+      "description": "Meeting agenda items discussed",
+      "extraction_hints": ["agenda", "topic", "item", "議題", "項目"]
+    },
+    {
+      "name": "decisions_made",
+      "type": "array",
+      "required": false,
+      "description": "Decisions and resolutions made during the meeting",
+      "extraction_hints": ["decision", "resolution", "agreed", "決定", "合意"]
+    },
+    {
+      "name": "action_items",
+      "type": "array",
+      "required": false,
+      "description": "Action items and assignments",
+      "extraction_hints": ["action", "task", "assignment", "todo", "アクション", "タスク"]
+    },
+    {
+      "name": "next_steps",
+      "type": "array",
+      "required": false,
+      "description": "Next steps and follow-up actions",
+      "extraction_hints": ["next step", "follow up", "next meeting", "次のステップ", "フォローアップ"]
+    }
+  ],
+  "document_type": "meeting_minutes",
+  "confidence_threshold": 0.6,
+  "fallback_strategy": "partial"
+}

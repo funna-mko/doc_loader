@@ -1,0 +1,178 @@
+{
+  "document_info": {
+    "file_name": "api_spec.docx",
+    "format": "word",
+    "size": 2048,
+    "processed_at": "2025-09-02T20:02:40.721779",
+    "processing_version": "1.0.0"
+  },
+  "extracted_data": {
+    "title": "API仕様書 - ユーザー管理システム",
+    "purpose": "ユーザー管理システムのREST API仕様を定義する",
+    "summary": "ユーザーの作成、更新、削除、検索機能を提供するAPIの詳細仕様",
+    "functions": [
+      "ユーザー登録機能",
+      "ユーザー情報更新機能",
+      "ユーザー検索機能",
+      "ユーザー削除機能"
+    ],
+    "parameters": [
+      {
+        "name": "user_id",
+        "type": "string",
+        "description": "ユーザーの一意識別子",
+        "default_value": null,
+        "constraints": [
+          "UUID形式",
+          "必須項目"
+        ]
+      },
+      {
+        "name": "email",
+        "type": "string",
+        "description": "ユーザーのメールアドレス",
+        "default_value": null,
+        "constraints": [
+          "メール形式",
+          "一意制約"
+        ]
+      },
+      {
+        "name": "age",
+        "type": "number",
+        "description": "ユーザーの年齢",
+        "default_value": 0,
+        "constraints": [
+          "0以上",
+          "150以下"
+        ]
+      }
+    ],
+    "api_version": "v1.2.0",
+    "endpoints": [
+      "/api/users",
+      "/api/users/{id}",
+      "/api/users/search"
+    ],
+    "authentication": {
+      "type": "Bearer Token",
+      "required": true
+    }
+  },
+  "metadata": {
+    "processing_time": 1.25,
+    "methods_used": [
+      "semantic_extraction",
+      "json_formatting"
+    ],
+    "ai_models_used": [
+      "nlp_pipeline",
+      "semantic_extractor"
+    ],
+    "processing_stages": [
+      "parsing",
+      "analysis",
+      "formatting"
+    ],
+    "timestamp": "2025-09-02T20:02:40.721779",
+    "version": "1.0.0"
+  },
+  "confidence": [
+    {
+      "field_name": "title",
+      "score": 1.0,
+      "method": "semantic_title_extraction",
+      "details": {
+        "field_type": "string",
+        "required": true,
+        "has_value": true,
+        "value_length": 19,
+        "extraction_hints_used": 3
+      }
+    },
+    {
+      "field_name": "purpose",
+      "score": 1.0,
+      "method": "semantic_purpose_extraction",
+      "details": {
+        "field_type": "string",
+        "required": true,
+        "has_value": true,
+        "value_length": 26,
+        "extraction_hints_used": 3
+      }
+    },
+    {
+      "field_name": "summary",
+      "score": 1.0,
+      "method": "semantic_summary_extraction",
+      "details": {
+        "field_type": "string",
+        "required": false,
+        "has_value": true,
+        "value_length": 31,
+        "extraction_hints_used": 3
+      }
+    },
+    {
+      "field_name": "functions",
+      "score": 1.0,
+      "method": "semantic_function_extraction",
+      "details": {
+        "field_type": "array",
+        "required": false,
+        "has_value": true,
+        "value_length": 50,
+        "extraction_hints_used": 3
+      }
+    },
+    {
+      "field_name": "parameters",
+      "score": 1.0,
+      "method": "structured_parameter_extraction",
+      "details": {
+        "field_type": "array",
+        "required": false,
+        "has_value": true,
+        "value_length": 365,
+        "extraction_hints_used": 3
+      }
+    },
+    {
+      "field_name": "api_version",
+      "score": 0.9,
+      "method": "custom_field_extraction",
+      "details": {
+        "field_type": "string",
+        "required": false,
+        "has_value": true,
+        "value_length": 6,
+        "extraction_hints_used": 3
+      }
+    },
+    {
+      "field_name": "endpoints",
+      "score": 1.0,
+      "method": "custom_field_extraction",
+      "details": {
+        "field_type": "array",
+        "required": false,
+        "has_value": true,
+        "value_length": 54,
+        "extraction_hints_used": 3
+      }
+    },
+    {
+      "field_name": "authentication",
+      "score": 1.0,
+      "method": "custom_field_extraction",
+      "details": {
+        "field_type": "object",
+        "required": false,
+        "has_value": true,
+        "value_length": 42,
+        "extraction_hints_used": 3
+      }
+    }
+  ]
+}

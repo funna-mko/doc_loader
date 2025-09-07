@@ -1,0 +1,34 @@
+{
+  "target_fields": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": true,
+      "description": "Document title in multiple languages",
+      "extraction_hints": [
+        "title", "heading", "タイトル", "标题", "titre", "título", "заголовок"
+      ]
+    },
+    {
+      "name": "summary",
+      "type": "string",
+      "required": false,
+      "description": "Document summary",
+      "extraction_hints": [
+        "summary", "abstract", "要約", "摘要", "résumé", "resumen", "резюме"
+      ]
+    },
+    {
+      "name": "keywords",
+      "type": "array",
+      "required": false,
+      "description": "Key terms and concepts",
+      "extraction_hints": [
+        "keyword", "key term", "キーワード", "关键词", "mot-clé", "palabra clave"
+      ]
+    }
+  ],
+  "document_type": "multilingual_document",
+  "confidence_threshold": 0.6,
+  "fallback_strategy": "partial"
+}

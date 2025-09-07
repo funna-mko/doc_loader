@@ -1,0 +1,56 @@
+{
+  "target_fields": [
+    {
+      "name": "report_title",
+      "type": "string",
+      "required": true,
+      "description": "Title of the financial report",
+      "extraction_hints": ["financial report", "earnings", "revenue", "財務報告", "決算"]
+    },
+    {
+      "name": "reporting_period",
+      "type": "string",
+      "required": true,
+      "description": "Reporting period (quarter, year, etc.)",
+      "extraction_hints": ["period", "quarter", "year", "期間", "四半期"]
+    },
+    {
+      "name": "revenue",
+      "type": "object",
+      "required": false,
+      "description": "Revenue figures and breakdown",
+      "extraction_hints": ["revenue", "sales", "income", "売上", "収益"]
+    },
+    {
+      "name": "expenses",
+      "type": "object",
+      "required": false,
+      "description": "Expense categories and amounts",
+      "extraction_hints": ["expense", "cost", "expenditure", "費用", "支出"]
+    },
+    {
+      "name": "profit_loss",
+      "type": "object",
+      "required": false,
+      "description": "Profit and loss information",
+      "extraction_hints": ["profit", "loss", "net income", "利益", "損失"]
+    },
+    {
+      "name": "key_metrics",
+      "type": "array",
+      "required": false,
+      "description": "Key financial metrics and KPIs",
+      "extraction_hints": ["metric", "KPI", "ratio", "indicator", "指標", "比率"]
+    },
+    {
+      "name": "financial_charts",
+      "type": "array",
+      "required": false,
+      "description": "Financial charts and their data",
+      "extraction_hints": ["chart", "graph", "trend", "グラフ", "推移"]
+    }
+  ],
+  "document_type": "financial_report",
+  "confidence_threshold": 0.8,
+  "fallback_strategy": "partial"
+}

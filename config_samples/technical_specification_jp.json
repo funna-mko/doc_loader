@@ -1,0 +1,78 @@
+{
+  "_comment": "技術仕様書用の抽出設定（日本語対応）",
+  "target_fields": [
+    {
+      "name": "system_name",
+      "type": "string",
+      "required": true,
+      "description": "システム名またはプロダクト名",
+      "extraction_hints": ["システム名", "プロダクト名", "製品名", "アプリケーション名", "system", "product", "application"]
+    },
+    {
+      "name": "version",
+      "type": "string",
+      "required": false,
+      "description": "バージョン情報",
+      "extraction_hints": ["バージョン", "版", "リビジョン", "version", "revision", "v.", "Ver."]
+    },
+    {
+      "name": "overview",
+      "type": "string",
+      "required": true,
+      "description": "システムの概要",
+      "extraction_hints": ["概要", "概観", "全体像", "overview", "summary", "description"]
+    },
+    {
+      "name": "functional_requirements",
+      "type": "array",
+      "required": true,
+      "description": "機能要件",
+      "extraction_hints": ["機能要件", "機能", "要件", "requirement", "function", "feature"]
+    },
+    {
+      "name": "non_functional_requirements",
+      "type": "array",
+      "required": false,
+      "description": "非機能要件",
+      "extraction_hints": ["非機能要件", "性能", "セキュリティ", "可用性", "performance", "security", "availability"]
+    },
+    {
+      "name": "architecture",
+      "type": "object",
+      "required": false,
+      "description": "システムアーキテクチャ",
+      "extraction_hints": ["アーキテクチャ", "構成", "構造", "architecture", "structure", "design"]
+    },
+    {
+      "name": "technologies",
+      "type": "array",
+      "required": false,
+      "description": "使用技術・ツール",
+      "extraction_hints": ["技術", "ツール", "フレームワーク", "ライブラリ", "technology", "tool", "framework", "library"]
+    },
+    {
+      "name": "interfaces",
+      "type": "array",
+      "required": false,
+      "description": "インターフェース仕様",
+      "extraction_hints": ["インターフェース", "API", "連携", "interface", "integration", "endpoint"]
+    },
+    {
+      "name": "data_models",
+      "type": "array",
+      "required": false,
+      "description": "データモデル・データ構造",
+      "extraction_hints": ["データモデル", "データ構造", "テーブル", "スキーマ", "data model", "schema", "table"]
+    },
+    {
+      "name": "security_considerations",
+      "type": "array",
+      "required": false,
+      "description": "セキュリティ考慮事項",
+      "extraction_hints": ["セキュリティ", "認証", "認可", "暗号化", "security", "authentication", "authorization", "encryption"]
+    }
+  ],
+  "document_type": "technical_specification",
+  "confidence_threshold": 0.75,
+  "fallback_strategy": "partial"
+}

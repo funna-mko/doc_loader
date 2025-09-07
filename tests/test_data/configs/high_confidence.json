@@ -1,0 +1,21 @@
+{
+  "target_fields": [
+    {
+      "name": "document_title",
+      "type": "string",
+      "required": true,
+      "description": "Document title with high confidence requirement",
+      "extraction_hints": ["title", "heading"]
+    },
+    {
+      "name": "critical_info",
+      "type": "string",
+      "required": true,
+      "description": "Critical information that must be extracted accurately",
+      "extraction_hints": ["critical", "important", "key"]
+    }
+  ],
+  "document_type": "critical_document",
+  "confidence_threshold": 0.95,
+  "fallback_strategy": "error"
+}

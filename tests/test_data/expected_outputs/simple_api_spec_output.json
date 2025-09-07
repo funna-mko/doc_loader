@@ -1,0 +1,54 @@
+{
+  "document_info": {
+    "file_name": "simple_api_spec.xlsx",
+    "format": "excel",
+    "size": 2048,
+    "processed_at": "2024-01-01T12:00:00Z",
+    "processing_version": "1.0.0"
+  },
+  "extracted_data": {
+    "document_title": "API Design Specification",
+    "document_purpose": "This document defines the API design specifications for the system.",
+    "functional_overview": [
+      "User authentication",
+      "Data retrieval", 
+      "File upload"
+    ],
+    "parameters": [
+      {
+        "name": "api_key",
+        "type": "string",
+        "description": "API authentication key"
+      },
+      {
+        "name": "timeout",
+        "type": "number", 
+        "description": "Request timeout in seconds"
+      }
+    ]
+  },
+  "metadata": {
+    "processing_time": 2.5,
+    "methods_used": [
+      "openpyxl",
+      "spacy",
+      "nlp_pipeline"
+    ],
+    "ai_models_used": [
+      "spacy_en_core_web_sm"
+    ],
+    "processing_stages": {
+      "document_parsing": 0.8,
+      "text_analysis": 1.2,
+      "semantic_extraction": 0.5
+    },
+    "confidence_scores": {
+      "document_title": 0.95,
+      "document_purpose": 0.88,
+      "functional_overview": 0.82,
+      "parameters": 0.91
+    },
+    "timestamp": "2024-01-01T12:00:00Z",
+    "version": "1.0.0"
+  }
+}

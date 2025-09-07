@@ -1,0 +1,56 @@
+{
+  "target_fields": [
+    {
+      "name": "manual_title",
+      "type": "string",
+      "required": true,
+      "description": "Title of the user manual",
+      "extraction_hints": ["manual", "guide", "handbook", "マニュアル", "ガイド"]
+    },
+    {
+      "name": "product_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of the product or system covered",
+      "extraction_hints": ["product", "system", "software", "製品", "システム"]
+    },
+    {
+      "name": "version",
+      "type": "string",
+      "required": false,
+      "description": "Version of the product or manual",
+      "extraction_hints": ["version", "release", "バージョン", "リリース"]
+    },
+    {
+      "name": "installation_steps",
+      "type": "array",
+      "required": false,
+      "description": "Installation or setup instructions",
+      "extraction_hints": ["install", "setup", "configuration", "インストール", "設定"]
+    },
+    {
+      "name": "features",
+      "type": "array",
+      "required": false,
+      "description": "Main features and capabilities",
+      "extraction_hints": ["feature", "function", "capability", "機能", "特徴"]
+    },
+    {
+      "name": "troubleshooting",
+      "type": "array",
+      "required": false,
+      "description": "Common issues and solutions",
+      "extraction_hints": ["troubleshooting", "problem", "issue", "solution", "トラブル", "問題"]
+    },
+    {
+      "name": "screenshots",
+      "type": "array",
+      "required": false,
+      "description": "Screenshots and their descriptions",
+      "extraction_hints": ["screenshot", "image", "figure", "スクリーンショット", "画像"]
+    }
+  ],
+  "document_type": "user_manual",
+  "confidence_threshold": 0.7,
+  "fallback_strategy": "partial"
+}

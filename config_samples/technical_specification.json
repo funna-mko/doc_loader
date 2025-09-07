@@ -1,0 +1,49 @@
+{
+  "target_fields": [
+    {
+      "name": "document_title",
+      "type": "string",
+      "required": true,
+      "description": "The main title of the technical specification",
+      "extraction_hints": ["title", "specification", "仕様書", "タイトル"]
+    },
+    {
+      "name": "document_purpose",
+      "type": "string",
+      "required": true,
+      "description": "The purpose and scope of the specification",
+      "extraction_hints": ["purpose", "scope", "objective", "目的", "範囲"]
+    },
+    {
+      "name": "functional_overview",
+      "type": "array",
+      "required": true,
+      "description": "List of functional requirements and features",
+      "extraction_hints": ["function", "requirement", "feature", "機能", "要件"]
+    },
+    {
+      "name": "parameters",
+      "type": "array",
+      "required": false,
+      "description": "Technical parameters, settings, and configuration options",
+      "extraction_hints": ["parameter", "setting", "config", "option", "パラメータ", "設定"]
+    },
+    {
+      "name": "constraints",
+      "type": "array",
+      "required": false,
+      "description": "Technical constraints and limitations",
+      "extraction_hints": ["constraint", "limitation", "restriction", "制約", "制限"]
+    },
+    {
+      "name": "dependencies",
+      "type": "array",
+      "required": false,
+      "description": "External dependencies and prerequisites",
+      "extraction_hints": ["dependency", "prerequisite", "requirement", "依存", "前提"]
+    }
+  ],
+  "document_type": "technical_specification",
+  "confidence_threshold": 0.8,
+  "fallback_strategy": "partial"
+}

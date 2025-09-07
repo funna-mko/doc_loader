@@ -1,0 +1,28 @@
+{
+  "target_fields": [
+    {
+      "name": "document_title",
+      "type": "string",
+      "required": true,
+      "description": "The main title of the document",
+      "extraction_hints": ["title", "heading", "タイトル", "件名"]
+    },
+    {
+      "name": "document_purpose",
+      "type": "string",
+      "required": false,
+      "description": "The purpose or objective of the document",
+      "extraction_hints": ["purpose", "objective", "目的", "概要"]
+    },
+    {
+      "name": "functional_overview",
+      "type": "array",
+      "required": false,
+      "description": "List of main functions or features described in the document",
+      "extraction_hints": ["function", "feature", "capability", "機能", "特徴"]
+    }
+  ],
+  "document_type": "general",
+  "confidence_threshold": 0.7,
+  "fallback_strategy": "partial"
+}

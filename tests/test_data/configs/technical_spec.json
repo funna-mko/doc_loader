@@ -1,0 +1,35 @@
+{
+  "target_fields": [
+    {
+      "name": "specification_title",
+      "type": "string",
+      "required": true,
+      "description": "Technical specification title",
+      "extraction_hints": ["specification", "spec", "title", "仕様書", "技術仕様"]
+    },
+    {
+      "name": "requirements",
+      "type": "array",
+      "required": true,
+      "description": "List of technical requirements",
+      "extraction_hints": ["requirement", "req", "必要条件", "要件", "需求"]
+    },
+    {
+      "name": "parameters",
+      "type": "object",
+      "required": false,
+      "description": "Configuration parameters and settings",
+      "extraction_hints": ["parameter", "config", "setting", "パラメータ", "参数"]
+    },
+    {
+      "name": "constraints",
+      "type": "array",
+      "required": false,
+      "description": "Technical constraints and limitations",
+      "extraction_hints": ["constraint", "limitation", "制約", "限制"]
+    }
+  ],
+  "document_type": "technical_specification",
+  "confidence_threshold": 0.8,
+  "fallback_strategy": "partial"
+}

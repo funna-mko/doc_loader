@@ -1,0 +1,56 @@
+{
+  "target_fields": [
+    {
+      "name": "report_title",
+      "type": "string",
+      "required": true,
+      "description": "Title of the analysis report",
+      "extraction_hints": ["title", "report", "analysis", "レポート", "分析"]
+    },
+    {
+      "name": "executive_summary",
+      "type": "string",
+      "required": false,
+      "description": "Executive summary of key findings",
+      "extraction_hints": ["summary", "overview", "key findings", "要約", "概要"]
+    },
+    {
+      "name": "data_sources",
+      "type": "array",
+      "required": false,
+      "description": "Data sources used in the analysis",
+      "extraction_hints": ["data source", "dataset", "source", "データソース", "データ"]
+    },
+    {
+      "name": "methodology",
+      "type": "string",
+      "required": false,
+      "description": "Analysis methodology and approach",
+      "extraction_hints": ["methodology", "approach", "method", "手法", "方法"]
+    },
+    {
+      "name": "key_findings",
+      "type": "array",
+      "required": true,
+      "description": "Main findings and insights from the analysis",
+      "extraction_hints": ["finding", "insight", "result", "conclusion", "発見", "結果"]
+    },
+    {
+      "name": "recommendations",
+      "type": "array",
+      "required": false,
+      "description": "Recommendations based on the analysis",
+      "extraction_hints": ["recommendation", "suggestion", "action", "推奨", "提案"]
+    },
+    {
+      "name": "charts_graphs",
+      "type": "array",
+      "required": false,
+      "description": "Charts and graphs with their descriptions",
+      "extraction_hints": ["chart", "graph", "figure", "visualization", "グラフ", "図表"]
+    }
+  ],
+  "document_type": "analysis_report",
+  "confidence_threshold": 0.6,
+  "fallback_strategy": "partial"
+}

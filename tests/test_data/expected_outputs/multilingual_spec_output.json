@@ -1,0 +1,58 @@
+{
+  "document_info": {
+    "file_name": "multilingual_spec.docx",
+    "format": "word",
+    "size": 3072,
+    "processed_at": "2024-01-01T12:00:00Z",
+    "processing_version": "1.0.0"
+  },
+  "extracted_data": {
+    "title": "多言語システム仕様書 / Multilingual System Specification",
+    "summary": "このドキュメントは多言語対応システムの仕様を定義します。This document defines specifications for a multilingual system.",
+    "keywords": [
+      "多言語",
+      "multilingual", 
+      "システム",
+      "system",
+      "仕様書",
+      "specification"
+    ],
+    "functional_overview": [
+      "多言語テキスト処理 / Multilingual text processing",
+      "自動言語検出 / Automatic language detection",
+      "リアルタイム翻訳 / Real-time translation"
+    ]
+  },
+  "metadata": {
+    "processing_time": 3.2,
+    "methods_used": [
+      "python-docx",
+      "spacy",
+      "langdetect",
+      "nlp_pipeline"
+    ],
+    "ai_models_used": [
+      "spacy_en_core_web_sm",
+      "spacy_ja_core_news_sm"
+    ],
+    "processing_stages": {
+      "document_parsing": 1.0,
+      "language_detection": 0.5,
+      "text_analysis": 1.4,
+      "semantic_extraction": 0.3
+    },
+    "confidence_scores": {
+      "title": 0.92,
+      "summary": 0.85,
+      "keywords": 0.78,
+      "functional_overview": 0.88
+    },
+    "language_detection": {
+      "primary_language": "mixed",
+      "detected_languages": ["ja", "en"],
+      "confidence": 0.89
+    },
+    "timestamp": "2024-01-01T12:00:00Z",
+    "version": "1.0.0"
+  }
+}

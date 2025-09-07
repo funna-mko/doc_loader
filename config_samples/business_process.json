@@ -1,0 +1,50 @@
+{
+  "_comment": "ビジネスプロセス文書用の抽出設定",
+  "target_fields": [
+    {
+      "name": "process_name",
+      "type": "string",
+      "required": true,
+      "description": "ビジネスプロセスの名称",
+      "extraction_hints": ["process", "workflow", "procedure", "プロセス", "手順", "業務", "フロー"]
+    },
+    {
+      "name": "process_purpose",
+      "type": "string",
+      "required": true,
+      "description": "プロセスの目的と目標",
+      "extraction_hints": ["purpose", "objective", "goal", "目的", "目標", "狙い", "意図"]
+    },
+    {
+      "name": "process_steps",
+      "type": "array",
+      "required": true,
+      "description": "ビジネスプロセスの順次ステップ",
+      "extraction_hints": ["step", "stage", "phase", "activity", "ステップ", "段階", "工程", "作業"]
+    },
+    {
+      "name": "roles_responsibilities",
+      "type": "array",
+      "required": false,
+      "description": "プロセスにおける役割と責任",
+      "extraction_hints": ["role", "responsibility", "owner", "担当", "責任", "役割", "担当者"]
+    },
+    {
+      "name": "decision_points",
+      "type": "array",
+      "required": false,
+      "description": "プロセスの判断ポイントと基準",
+      "extraction_hints": ["decision", "criteria", "condition", "判断", "条件", "基準", "決定"]
+    },
+    {
+      "name": "inputs_outputs",
+      "type": "object",
+      "required": false,
+      "description": "プロセスの入力と出力",
+      "extraction_hints": ["input", "output", "deliverable", "入力", "出力", "成果物", "結果"]
+    }
+  ],
+  "document_type": "business_process",
+  "confidence_threshold": 0.7,
+  "fallback_strategy": "partial"
+}

@@ -1,0 +1,51 @@
+{
+  "_comment": "日本語ドキュメント用の基本抽出設定テンプレート",
+  "_usage": "このテンプレートをコピーして、必要に応じてフィールドを追加・変更してください",
+  "target_fields": [
+    {
+      "name": "document_title",
+      "type": "string",
+      "required": true,
+      "description": "ドキュメントのタイトル",
+      "extraction_hints": ["タイトル", "題名", "件名", "表題", "title", "heading"]
+    },
+    {
+      "name": "document_purpose",
+      "type": "string",
+      "required": false,
+      "description": "ドキュメントの目的",
+      "extraction_hints": ["目的", "狙い", "意図", "purpose", "objective", "goal"]
+    },
+    {
+      "name": "summary",
+      "type": "string",
+      "required": false,
+      "description": "ドキュメントの要約",
+      "extraction_hints": ["要約", "概要", "まとめ", "summary", "overview", "abstract"]
+    },
+    {
+      "name": "key_points",
+      "type": "array",
+      "required": false,
+      "description": "重要なポイントや主要項目",
+      "extraction_hints": ["重要", "ポイント", "要点", "主要", "key", "important", "main"]
+    },
+    {
+      "name": "contact_info",
+      "type": "object",
+      "required": false,
+      "description": "連絡先情報",
+      "extraction_hints": ["連絡先", "問い合わせ", "担当者", "メール", "電話", "contact", "email", "phone"]
+    },
+    {
+      "name": "date_info",
+      "type": "object",
+      "required": false,
+      "description": "日付情報（作成日、更新日など）",
+      "extraction_hints": ["日付", "作成日", "更新日", "期限", "date", "created", "updated", "deadline"]
+    }
+  ],
+  "document_type": "general",
+  "confidence_threshold": 0.6,
+  "fallback_strategy": "partial"
+}
